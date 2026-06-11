@@ -43,6 +43,17 @@ Nhập:
 
 - Username của Raspberry Pi
 - Password của Raspberry Pi
+### 3. Kiểm tra Tailscale
+
+Mở Command Prompt với quyền Administrator và chạy:
+```text
+tailscale up
+```
+Nếu báo lỗi, thử:
+```text
+tailscale login
+```
+hoặc mở ứng dụng Tailscale từ Start Menu và đăng nhập lại bằng cùng tài khoản với Raspberry Pi.\
 
 ## Kết quả
 
