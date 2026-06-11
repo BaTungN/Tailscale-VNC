@@ -4,7 +4,11 @@ Trên Raspberry Pi
 
 Cài Tailscale:
 
-'''
-curl -fsSL https://tailscale.com/install.sh | sh
-'''
+
+```bash
+git clone https://github.com/user/project.git
+cd project
+pip install -r requirements.txt
+python main.py
+```
 sudo tailscale up
