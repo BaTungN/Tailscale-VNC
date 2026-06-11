@@ -1,28 +1,49 @@
-# Tailscale-VNC
-Cách cấu hình Tailscale + VNC cho raspi
-Trên Raspberry Pi
+# Tailscale + VNC
 
-Cài Tailscale:
-##Trên Raspberry Pi
-Cài Tailscale:
+Cách cấu hình **Tailscale + VNC** để remote Raspberry Pi qua Internet.
+
+## Trên Raspberry Pi
+
+### Cài Tailscale
+
 ```bash
 curl -fsSL https://tailscale.com/install.sh | sh
 sudo tailscale up
 ```
-##Trên Windows
-Cài Tailscale và đăng nhập cùng tài khoản.
-1.Sau đó:
-Xem IP Tailscale của Pi:
+
+### Lấy địa chỉ IP Tailscale
+
 ```bash
 tailscale ip -4
 ```
+
 Ví dụ:
-```bash
+
+```text
 100.101.102.103
 ```
-2.Mở VNC Viewer trên Windows.
-3.Kết nối:
-```bash
+
+## Trên Windows
+
+### 1. Cài Tailscale
+
+Cài Tailscale và đăng nhập bằng cùng tài khoản với Raspberry Pi.
+
+### 2. Mở VNC Viewer
+
+Kết nối tới:
+
+```text
 100.101.102.103:5900
 ```
-Hai máy có thể ở bất kỳ đâu miễn đều có Internet.
+
+### 3. Đăng nhập
+
+Nhập:
+
+- Username của Raspberry Pi
+- Password của Raspberry Pi
+
+## Kết quả
+
+Hai máy có thể ở bất kỳ đâu, miễn là đều có kết nối Internet.
