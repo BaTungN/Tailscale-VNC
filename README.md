@@ -55,6 +55,10 @@ tailscale login
 ```
 hoặc mở ứng dụng Tailscale từ Start Menu và đăng nhập lại bằng cùng tài khoản với Raspberry Pi.\
 
+Kiem tra enable tailscale
+```text
+sudo systemctl status tailscaled
+```
 ## Kết quả
 
 Hai máy có thể ở bất kỳ đâu, miễn là đều có kết nối Internet.
